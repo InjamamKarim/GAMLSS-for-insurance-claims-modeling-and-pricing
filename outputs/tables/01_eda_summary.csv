@@ -1,0 +1,12 @@
+"Variable","Class","Missing","Min","Median","Mean","Max"
+"LGA","factor",0,NA,NA,NA,NA
+"SD","integer",0,1,7,6.4943,13
+"Claims","integer",0,0,136.5,586.6875,6524
+"Pop_density","numeric",0,0,4e-04,0.0566,0.6876
+"KI","integer",0,11,288.5,650.6193,4201
+"Accidents","integer",0,17,420.5,1153.0966,9416
+"Population","integer",0,1450,35575,93184.9432,584900
+"L_Population","numeric",0,7.2793,10.4793,10.6339,13.2792
+"L_Accidents","numeric",0,2.8332,6.0414,6.1784,9.1502
+"L_KI","numeric",0,2.3979,5.6646,5.7867,8.3431
+"L_Popdensity","numeric",0,-13.8155,-7.8628,-6.606,-0.3745
